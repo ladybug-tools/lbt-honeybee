@@ -1,4 +1,4 @@
 honeybee-radiance-postprocess==0.6.11
 honeybee-energy[openstudio,standards]==1.130.4
 honeybee-display==0.6.4
-lbt-ladybug==0.27.226
+lbt-ladybug==0.27.227
